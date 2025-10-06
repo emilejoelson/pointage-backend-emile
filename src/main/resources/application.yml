@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: Pointage
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/jwork_erp_2
+    username: root
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+server:
+  port: 9895
+  # address: 0.0.0.0
+
+security:
+  jwt:
+    secret-key: 2c3c5902e582843b1de61c8ae8b6ca36f2636c5378120d96405753b7716a6381
+    # 1 month in milliseconds
+    expiration-time: 2592000000
